@@ -1,8 +1,8 @@
 class Floofclaw < Formula
   desc "Tiny C runtime for durable AI agents"
   homepage "https://floofclaw.com/"
-  url "https://github.com/FloofLogic/Floofclaw/releases/download/v0.32.0/floofclaw-v0.32.0-darwin-arm64.tar.gz"
-  sha256 "ece203db6a01ae9f6c0d7664016dcac8fea280ee9b9b2e619e0b356159442c61"
+  url "https://github.com/FloofLogic/Floofclaw/releases/download/v0.33.0/floofclaw-v0.33.0-darwin-arm64.tar.gz"
+  sha256 "46437c24b16217f9f05f26f827c926ef756632752bc253f18a0e5fa3e8ed25d8"
   license "Apache-2.0"
 
   depends_on arch: :arm64
