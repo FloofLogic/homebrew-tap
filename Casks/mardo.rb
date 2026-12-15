@@ -1,6 +1,6 @@
 cask "mardo" do
-  version "1.2.7"
-  sha256 "acc3fb9518bd25f2b32d66574ead37160df84eac0b7c6cfd3abfb0070e2c22d5"
+  version "1.2.8"
+  sha256 "ed8b213c8150974f26f472da62333f1bace196908b355f38f8974d21727c9e51"
 
   url "https://github.com/FloofLogic/mardo/releases/download/v#{version}/Mardo.zip"
   name "Mardo"
