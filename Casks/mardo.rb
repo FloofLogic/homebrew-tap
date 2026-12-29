@@ -4,7 +4,7 @@ cask "mardo" do
 
   url "https://github.com/FloofLogic/mardo/releases/download/v#{version}/Mardo.zip"
   name "Mardo"
-  desc "Native file-first Markdown viewer and editor"
+  desc "Native file-first Markdown editor and viewer"
   homepage "https://mardo.app/"
 
   livecheck do
